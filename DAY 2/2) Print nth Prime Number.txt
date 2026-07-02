@@ -1,0 +1,25 @@
+2) Print nth Prime Number
+	input = 5
+	output = 11
+
+	input = 7
+	output = 17
+
+Program:
+
+n = int(input())
+
+count = 0
+num = 2
+
+while True:
+    for i in range(2, num):
+        if num % i == 0:
+            break
+    else:
+        count += 1
+        if count == n:
+            print(num)
+            break
+
+    num += 1

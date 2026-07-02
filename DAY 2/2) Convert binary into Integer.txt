@@ -1,0 +1,20 @@
+2) Convert binary into Integer
+input = 100       output = 4
+input = 1000     output = 8
+input = 1010     output = 10
+input = 11         output = 3
+
+Program:
+
+binary = int(input())
+
+power = 0
+decimal = 0
+
+while binary > 0:
+    digit = binary % 10
+    decimal = decimal + digit * (2 ** power)
+    power += 1
+    binary = binary // 10
+
+print(decimal)

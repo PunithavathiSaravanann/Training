@@ -1,0 +1,15 @@
+4) Return a single digit of sum of number
+	input = 657
+	output = 9
+
+	input = 87
+	output = 6
+
+Program:
+
+4) Return a single digit of sum of number
+	input = 657
+	output = 9
+
+	input = 87
+	output = 6
